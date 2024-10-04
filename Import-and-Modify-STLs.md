@@ -12,3 +12,13 @@
 ## Convert Mesh to Solid
 * Mesh > Modify > Convert Mesh
     * Parametric, Faceted.
+    * This can hang for a bit as it computes.
+        * The more facets, the longer the time.
+    * Before to low poly the object before doing this to reduce time and complexity.
+
+## Split Object
+Split the object into pieces and keep only the desired part.
+
+1. Create an offset plane at the level to make a cut.
+2. Solid > Modify > Split Body
+    * Select the body, and then the offset plane.
