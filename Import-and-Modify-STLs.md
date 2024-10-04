@@ -22,3 +22,6 @@ Split the object into pieces and keep only the desired part.
 1. Create an offset plane at the level to make a cut.
 2. Solid > Modify > Split Body
     * Select the body, and then the offset plane.
+
+## Scale Object
+* Solid > Modify > Scale
