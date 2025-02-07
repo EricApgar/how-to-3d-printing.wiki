@@ -8,13 +8,14 @@
 
 ## Change the Surface Count (adjust low/high poly)
 * Mesh > Modify > Reduce
+    * "Proportion" is a scale factor, so set to a value less than 1 to make it low poly.
 
 ## Convert Mesh to Solid
 * Mesh > Modify > Convert Mesh
     * Parametric, Faceted.
     * This can hang for a bit as it computes.
         * The more facets, the longer the time.
-    * Before to low poly the object before doing this to reduce time and complexity.
+    * Better to low poly the object before doing this to reduce time and complexity.
 
 ## Split Object
 Split the object into pieces and keep only the desired part.
