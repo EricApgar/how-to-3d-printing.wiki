@@ -9,6 +9,7 @@
 ## Change the Surface Count (adjust low/high poly)
 * Mesh > Modify > Reduce
     * "Proportion" is a scale factor, so set to a value less than 1 to make it low poly.
+    * There does seem to be a limit on how low you can go. No difference between .5 and .025 noticed.
 
 ## Convert Mesh to Solid
 * Mesh > Modify > Convert Mesh
